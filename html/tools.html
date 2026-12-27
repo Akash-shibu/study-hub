@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study tools | Study Hub</title>
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-root="../">
+<header id="nav"></header>
+<main>
+<h1>Study tools</h1>
+<section><h2>Focus timer</h2><p id="time">25:00</p><button id="start">Start</button> <button id="reset">Reset</button></section>
+<section><h2>Quick quiz</h2><p>Which HTML tag creates a link?</p><div class="quiz"><button>&lt;link&nbsp;&gt;</button><button data-ok>&lt;a&nbsp;&gt;</button><button>&lt;href&gt;</button></div><p id="result" aria-live="polite"></p></section>
+<section><h2>CGPA calculator</h2><p>Enter each semester's SGPA (0 to 10) and credits.</p>
+<div id="rows"></div><button id="add">Add semester</button> <button id="calc">Calculate CGPA</button>
+<p id="cgpa" aria-live="polite"></p><canvas id="chart"></canvas></section>
+</main>
+<footer>Study Hub, made by first-year CSE students</footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="../js/tools.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>
